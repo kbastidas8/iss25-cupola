@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    environment:
+      - NASA_API_KEY=${NASA_API_KEY}
+    volumes:
+      - ./backend:/app
